@@ -39,7 +39,9 @@ export default function QuranSurvey() {
   const [errorMessage, setErrorMessage] = useState("");
   const [imageLoaded, setImageLoaded] = useState(false);
 
-  const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL;
+  // const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL;
+
+  const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbztCO4bSaMNt95xVSqXtM8EA6OUIuXAPeSHN9FQWkoGJ5ZHhDfTueQmEOadbbFLxPIOQg/exec";
 
   // Preload background image (FIXED)
   React.useEffect(() => {
